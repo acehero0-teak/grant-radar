@@ -1,0 +1,8 @@
+# 지원금 안내 사이트 (https://grant.netgreatest.com)
+
+> 정부·지자체 지원금 및 보조금 맞춤 안내 레이더
+
+## 주요 페이지
+- https://grant.netgreatest.com/about.html
+- https://grant.netgreatest.com/
+- https://grant.netgreatest.com/privacy.html
